@@ -126,8 +126,9 @@ Site Map
 <img width="1536" height="1024" alt="sorting map" src="https://github.com/user-attachments/assets/297b7d8b-58cd-4a6c-875a-775f5c579fd8" />
 
 User FLow
-<img width="3400" height="2500" alt="use flow المريض" src="https://github.com/user-attachments/assets/d1bcf4c1-8f88-4d59-b0b4-9a33390a4652" />
-<img width="1536" height="1024" alt="Survuy" src="https://github.com/user-attachments/assets/0f9827b9-1f51-4212-961b-993548413c16" />
+<img width="3400" height="2500" alt="use flow المريض" src="https://github.com/user-attachments/assets/995b8306-a4d0-456d-8376-47c901dfc9ed" />
+<img width="3400" height="2020" alt="Rosheta_Pharmacist_User_Flow" src="https://github.com/user-attachments/assets/8bf24f1e-526f-4dac-b434-ba4478b46258" />
+
 
 ## Poster: 
 <img width="1024" height="1024" alt="Rosheta Poster (1) (2)" src="https://github.com/user-attachments/assets/82bfd190-c690-4a68-8c43-60bac4427323" />
